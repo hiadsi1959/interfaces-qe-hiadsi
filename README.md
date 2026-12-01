@@ -29,7 +29,7 @@ Open **http://127.0.0.1:8090/**
 
 | Interface | Archive |
 |-----------|---------|
-| Interface-QE v1.2 | `telechargements/Interface-QE_v1.2_2026-09-03.tar.gz` (aussi `Interface-QE_v1.tar.gz`) — workflows E-P-O, fiche technique HTML/PDF · 2026-09-03 |
+| Interface-QE v3 | `telechargements/Interface-QE_v3_2026-12-01.tar.gz` (aussi `Interface-QE_v1.tar.gz`) — fiche technique Results HTML/PDF/MD, QE bin portable, E-P-O · **2026-12-01** |
 | QE Input Generator | `telechargements/generation_inputs-QE_v1.3_2026-11-25.tar.gz` (aussi `generation_inputs-QE.tar.gz`) — QE 7.5+ HUBBARD après K_POINTS, DFT+U/magnétisme SCF–phonons–optique, CIF UI v1.3 · **2026-11-25** |
 | Pseudopotential Generator v1.4 corrigé | Release [`v1.4.1`](https://github.com/hiadsi1959/interfaces-qe-hiadsi/releases/tag/v1.4.1) → `generation_pseudos_v1.4_2026-11-20_corrige.tar.gz` · 2026-11-20 · corrigé |
 | Supra-QE v1.4 | `telechargements/supra-QE_v1.4_2026-10-01.tar.gz` — WF1 + WF2, magnétisme, base littérature (éléments et composés), exports JSON/CSV pour IA · **2026-10-01** |
