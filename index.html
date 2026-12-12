@@ -224,14 +224,16 @@
               en HTML dans l’interface (bouton <em>Guide</em>, FR/EN, sommaire et figures).</p>
             </li>
             <li>
-              <h3><span class="pres-n">05</span> Interface Supra-QE <span class="tag tag-version">v1.4 · 2026-12-02</span></h3>
+              <h3><span class="pres-n">05</span> Interface Supra-QE <span class="tag tag-version">v1.4 · 2026-12-12</span></h3>
               <p><strong>Description.</strong> Plateforme axée sur la supraconductivité conventionnelle
               et le couplage électron–phonon (Quantum&nbsp;ESPRESSO).</p>
               <p><strong>Fonctionnalités clés.</strong> Voie classique (McMillan / Allen–Dynes) et voie EPW (Éliashberg) :
               α²F(ω), λ, ω<sub>log</sub>, T<sub>c</sub>, Δ(T) ; <strong>v1.4</strong> magnétisme (non magnétique, collinéaire, SOC) sur SCF/NSCF ;
-              enchaînement avec estimations wall-clock ; surface de Fermi 3D (<code>fs.x</code> → <strong>XCrySDen</strong>) ;
+              enchaînement avec estimations wall-clock ; surface de Fermi (<code>fs.x</code> → <strong>XCrySDen</strong> ou WebGL dans le navigateur) ;
               binaires QE via <code>scripts/supra_qe_bins.sh</code>.
-              <strong>Mise à jour 2026-10-01</strong> — guide d’accueil encadré ; base littérature (éléments et composés, références) dans Résultats ; exports JSON / CSV pour une exploitation par IA.</p>
+              <strong>Mise à jour 2026-12-12</strong> — état pipeline unifié (<code>supra_state.js</code>) ; ETA <code>ph.x</code> après reprise ;
+              autre PC / LAN (token API, <code>docs/AUTRE_PC.md</code>) ; audit <code>scripts/audit_profond.sh</code>.
+              <strong>2026-10-01</strong> — guide d’accueil ; base littérature ; exports JSON / CSV pour IA.</p>
             </li>
             <li>
               <h3><span class="pres-n">06</span> Interface QE–ALAMODE <span class="tag tag-version">v1.3 · 2026-10-01</span></h3>
@@ -345,14 +347,15 @@
               The v1.3 user guide is also readable as HTML inside the interface (<em>Guide</em> button, FR/EN, contents and figures).</p>
             </li>
             <li>
-              <h3><span class="pres-n">05</span> Supra-QE Interface <span class="tag tag-version">v1.4 · 2026-12-02</span></h3>
+              <h3><span class="pres-n">05</span> Supra-QE Interface <span class="tag tag-version">v1.4 · 2026-12-12</span></h3>
               <p><strong>Description.</strong> An analysis module focused on conventional superconductivity
               and electron–phonon coupling (Quantum&nbsp;ESPRESSO).</p>
               <p><strong>Key features.</strong> Classic route (McMillan / Allen–Dynes) and EPW (Éliashberg):
               α²F(ω), λ, ω<sub>log</sub>, T<sub>c</sub>, Δ(T); <strong>v1.4</strong> magnetic &amp; non-magnetic materials (SCF/NSCF);
-              chain timing; 3D Fermi surface (<code>fs.x</code> → <strong>XCrySDen</strong>); QE binaries via
+              chain timing; Fermi surface (<code>fs.x</code> → <strong>XCrySDen</strong> or in-browser WebGL); QE binaries via
               <code>scripts/supra_qe_bins.sh</code>.
-              <strong>2026-10-01 update</strong> — framed home guide; literature database (elements and compounds, with references) in Results; JSON / CSV exports for AI use.</p>
+              <strong>2026-12-12 update</strong> — unified pipeline state; <code>ph.x</code> ETA after resume; LAN/API token (<code>docs/AUTRE_PC.md</code>); audit script.
+              <strong>2026-10-01</strong> — literature database; JSON / CSV exports for AI.</p>
             </li>
             <li>
               <h3><span class="pres-n">06</span> QE–ALAMODE Interface <span class="tag tag-version">v1.3 · 2026-10-01</span></h3>
@@ -588,13 +591,14 @@
           <article class="interface-item reveal" itemscope itemtype="https://schema.org/SoftwareApplication">
             <div class="iface-num">05</div>
             <div class="iface-body">
-              <h3 itemprop="name">Supra-QE <span class="tag tag-version">v1.4 · 2026-12-02</span></h3>
+              <h3 itemprop="name">Supra-QE <span class="tag tag-version">v1.4 · 2026-12-12</span></h3>
               <p itemprop="description">
                 Conventional superconductivity and electron–phonon coupling: WF1 classic (λ / ω<sub>log</sub> / T<sub>c</sub>,
                 McMillan–Allen–Dynes) and WF2 EPW (Éliashberg). <strong>v1.4</strong> — magnetic &amp; non-magnetic workflows
                 (nspin, SOC on SCF/NSCF), QE binary linking (<code>fs.x</code>, <code>epw.x</code>, …),
-                Fermi-surface + XCrySDen, results explorer, <code>configure.sh</code> for HPC / powerful workstations.
-                <strong>2026-10-01</strong> — literature catalogue (elements and compounds) beside the calculation, plus JSON / CSV exports for AI.
+                Fermi surface (XCrySDen or in-browser WebGL), results explorer, LAN access with API token.
+                <strong>2026-12-12</strong> — unified step state, <code>ph.x</code> ETA after resume, other-PC guide, deep audit script.
+                <strong>2026-10-01</strong> — literature catalogue plus JSON / CSV exports for AI.
               </p>
               <span class="tag">Port 8765</span>
               <p class="kw-label">Keywords</p>
@@ -614,13 +618,13 @@
                 <li>magnetic materials</li>
                 <li>nspin / SOC</li>
               </ul>
-              <span class="iface-release-date" title="Release date">v1.4 · 2026-12-02</span>
+              <span class="iface-release-date" title="Release date">v1.4 · 2026-12-12</span>
             </div>
             <div class="iface-actions">
               <button type="button" class="btn btn-sm btn-download"
                 data-interface="supra-QE"
                 data-label="Supra-QE v1.4"
-                data-file="telechargements/supra-QE_v1.4_2026-12-02.tar.gz">Download</button>
+                data-file="telechargements/supra-QE_v1.4_2026-12-12.tar.gz">Download</button>
             </div>
           </article>
 
@@ -828,7 +832,7 @@
             <li><strong>Pseudopotential Generator</strong> — search, select &amp; generate <span class="tag tag-version">v1.4 · 2026-11-20 · corrigé</span> (autonome ; générateurs embarqués)</li>
             <li><strong>QE Calculation Interface</strong> — DFT/DFPT execution and tracking <span class="tag tag-version">v3 · 2026-12-01</span> (Results fiche technique, portable QE path, E-P-O)</li>
             <li><strong>thermo_pw Interface</strong> — thermodynamic and elastic properties <span class="tag tag-version">v1.3 · 2026-12-01</span> (output directory choice; DFPT optional on P1/P5; corrected QHA ETAs; continue P2→P3; P2 CALPHAD opt-in)</li>
-            <li><strong>Supra-QE Interface</strong> — superconductivity and electron–phonon coupling <span class="tag tag-version">v1.4 · 2026-12-02</span> (classic + EPW; magnetism v1.4; literature database; JSON/CSV for AI; fs.x / XCrySDen)</li>
+            <li><strong>Supra-QE Interface</strong> — superconductivity and electron–phonon coupling <span class="tag tag-version">v1.4 · 2026-12-12</span> (classic + EPW; magnetism; LAN/token; Fermi 3D browser + XCrySDen; audit 2026-12-12)</li>
             <li><strong>QE–ALAMODE Interface</strong> — anharmonic phonons and lattice κ<sub>L</sub> <span class="tag tag-version">v1.3 · 2026-10-01</span> (standalone pack, no outputs; fixed &amp; tested on Nb; MPI/OpenMP)</li>
             <li><strong>Optimisation-QE Interface</strong> — VC-RELAX → RELAX → SCF optimization <span class="tag tag-version">v1.0 · 2026-09-26</span> (standalone pack; conductor vs gap screening after SCF → continue with Supra-QE for metals)</li>
             <li><strong>parametre-U Interface</strong> — Hubbard U from hp.x linear response <span class="tag tag-version">v1.0 · 2026-10-09</span> (CIF/scf.in; 12 magnetic×electronic cases; Fr/En; standalone pw.x+hp.x)</li>
@@ -890,8 +894,8 @@ cd ~/thermo_pw
 ./config_autre_pc.sh          # prérequis + chemins QE (une fois)
 ./DEMARRER.sh
 # → http://127.0.0.1:8000/</pre>
-          <p style="margin-top:1rem"><strong>Example — Supra-QE v1.4 · 2026-12-02</strong></p>
-          <pre>tar xzf supra-QE_v1.4_2026-12-02.tar.gz
+          <p style="margin-top:1rem"><strong>Example — Supra-QE v1.4 · 2026-12-12</strong></p>
+          <pre>tar xzf supra-QE_v1.4_2026-12-12.tar.gz
 cd supra-QE
 ./configure.sh --yes --qe-bin ~/q-e-qe-7.5/bin   # prérequis système + venv + liens QE → bin/
 # équivalent : ./INSTALL_AUTOMATIQUE.sh -y --qe-bin ~/q-e-qe-7.5/bin
@@ -1054,9 +1058,9 @@ cd generation_pseudos
 
         <div class="note-panel reveal" id="install-supra-autre-pc">
           <p><strong>Installation détaillée — Supra-QE v1.4 sur un autre PC (PC de calcul)</strong>
-          <span style="font-size:0.92em;opacity:0.9">· mise à jour 2026-10-01</span></p>
+          <span style="font-size:0.92em;opacity:0.9">· mise à jour 2026-12-12</span></p>
           <p style="font-size:0.95em">
-            Archive <code>supra-QE_v1.4_2026-12-02.tar.gz</code> (~0,6 Mo compressée) : interface web + API Flask,
+            Archive <code>supra-QE_v1.4_2026-12-12.tar.gz</code> (~0,6 Mo compressée) : interface web + API Flask,
             générateurs d’inputs, explorateur de résultats, <strong>magnétisme v1.4</strong> (SCF/NSCF),
             base littérature (77 matériaux, références) et exports JSON / CSV pour IA,
             chrono calculs, synthèse Résultats (voies), Aide théorique (MathJax). <strong>Sans</strong> dossier <code>outputs/</code>
@@ -1067,7 +1071,7 @@ cd generation_pseudos
           <ol style="margin:0.6rem 0 0.6rem 1.2rem;font-size:0.95em">
             <li>Télécharger via le bouton <em>Download</em> de l’interface 05 (fichier dans
             <code>telechargements/</code> du site).</li>
-            <li>Extraire : <code>tar xzf supra-QE_v1.4_2026-12-02.tar.gz && cd supra-QE</code>.</li>
+            <li>Extraire : <code>tar xzf supra-QE_v1.4_2026-12-12.tar.gz && cd supra-QE</code>.</li>
             <li><strong>Une seule fois</strong> : <code>./configure.sh --yes --qe-bin /chemin/vers/qe/bin</code>
             installe les prérequis Ubuntu (<code>python3</code>, <code>python3-venv</code>, <code>pip</code>,
             <code>curl</code>, …), crée le venv Python, associe
@@ -1076,10 +1080,10 @@ cd generation_pseudos
             <code>scripts/associer_binaires_qe.sh</code>.</li>
             <li>Chaque session : <code>./DEMARRER.sh</code> → <strong>http://127.0.0.1:8765/interface/</strong>
             (jamais <code>file://</code>).</li>
-            <li>Pseudos <strong>Norm-Conserving</strong> (`.upf`) dans <code>pseudos/</code> · surface de Fermi 3D :
-            <strong>XCrySDen</strong> sur le PC qui exécute l’API (optionnel mais recommandé).</li>
+            <li>Pseudos <strong>Norm-Conserving</strong> (`.upf`) dans <code>pseudos/</code> · autre PC :
+            <code>docs/AUTRE_PC.md</code> (<code>SUPRA_ALLOW_LAN=1</code>, token, lien <code>?token=</code>).</li>
           </ol>
-          <pre>tar xzf supra-QE_v1.4_2026-12-02.tar.gz
+          <pre>tar xzf supra-QE_v1.4_2026-12-12.tar.gz
 cd supra-QE
 ./configure.sh --yes --qe-bin ~/q-e-qe-7.5/bin
 ./DEMARRER.sh
