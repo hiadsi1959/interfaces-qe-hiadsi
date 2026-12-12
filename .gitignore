@@ -11,3 +11,7 @@ _patch_qe_alamode.py
 _qe_alamode_fixes/
 _qe_alamode_ui/
 smoke.pattern_HARMONIC
+
+# Pseudopotential Generator : packs trop gros pour git push (limite GitHub 100 Mo).
+# Publication via GitHub Releases (voir PUBLIER_RELEASE.sh).
+telechargements/generation_pseudos*.tar.gz

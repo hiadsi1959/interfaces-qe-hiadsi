@@ -46,15 +46,31 @@ The `.tar.gz` files in `telechargements/` are **links** to `5-Interfaces-hiadsi`
 
 ## Publish for everyone
 
+### Règle de taille (limite GitHub **100 Mo** par fichier dans un `git push`)
+
+| Taille de l’archive | Où la publier |
+|---------------------|---------------|
+| **≤ ~90 Mo** | Copier dans `telechargements/`, commit, `git push` |
+| **> ~90 Mo** | **GitHub Releases** : `./PUBLIER_RELEASE.sh <tag> <archive.tar.gz> "notes"` puis lien `releases/download/...` dans `index.html` (`data-file` du bouton Download) |
+
+**Pseudopotential Generator** : toujours via Releases (ex. tag [`v1.4.1`](https://github.com/hiadsi1959/interfaces-qe-hiadsi/releases/tag/v1.4.1)) — ne pas remettre de gros `generation_pseudos*.tar.gz` dans `telechargements/` (voir `.gitignore`).
+
+Avant chaque push :
+
+```bash
+./VERIFIER_AVANT_PUSH.sh && git push origin main
+```
+
 ### Option A — GitHub Pages (recommended, free)
 
 Target account: [hiadsi1959](https://github.com/hiadsi1959)  
 Repository: `interfaces-qe-hiadsi`  
 Public URL: `https://hiadsi1959.github.io/interfaces-qe-hiadsi/`
 
-1. Archives `.tar.gz` must be **copied** (not only linked) into `telechargements/`
-2. Push the site to GitHub (`main` branch)
-3. Enable **Settings → Pages** (`main` branch, `/` folder)
+1. Petites archives (≤ ~90 Mo) : copier dans `telechargements/` (pas seulement un lien symbolique)
+2. Grosses archives : Releases + mise à jour du lien dans `index.html`
+3. Push le site sur GitHub (`main`)
+4. **Settings → Pages** : branche `main`, dossier `/` (déjà actif)
 
 ### Option B — Netlify / Vercel
 
