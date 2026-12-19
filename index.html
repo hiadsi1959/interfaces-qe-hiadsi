@@ -931,9 +931,9 @@ cd supra-QE
 cd QE-Alamode_interface
 chmod +x configure.sh DEMARRER.sh ARRETER.sh
 
-./configure.sh --install-deps              # once : apt + Python (sudo)
-./configure.sh --non-interactif -y         # ./bin (pw.x, alm, anphon) + lib/ → config_local.sh
+./configure.sh -y                          # once : prerequisites + local API + paths of this PC
 ./configure.sh --check-only                # diagnostic
+# Browser on another PC: ./configure.sh -y --lan
 
 # Parallelism (edit config_local.sh, then restart API) — e.g. i9 · 64 GB :
 #   OpenMP-only QE : QE_NPROC=1  OMP_NUM_THREADS=24
@@ -945,7 +945,7 @@ chmod +x configure.sh DEMARRER.sh ARRETER.sh
 # Standalone pack if bin/pw.x + lib/ present · Ubuntu 24.04+ · pseudos .UPF in pseudos/</pre>
           <p style="margin-top:1rem;font-size:0.92em;opacity:0.9">
             <strong>Note.</strong> Archive (~79&nbsp;MB): <code>pw.x</code>, ALAMODE (<code>alm</code>, <code>anphon</code>, optional <code>analyze_phonons</code>)
-            and <code>lib/</code> (<code>LD_LIBRARY_PATH</code> at startup). Python deps via <code>configure.sh --install-deps</code>.
+            and <code>lib/</code> (<code>LD_LIBRARY_PATH</code> at startup). On another PC, <code>./configure.sh -y</code> installs prerequisites and writes the local API.
             Calculations run <em>on your PC</em> — this website is download only. Use <code>./DEMARRER.sh</code>, never <code>file://</code>.
           </p>
           <p style="margin-top:1rem"><strong>Example — Optimisation-QE v1.0 · 2026-09-26</strong></p>
@@ -1130,9 +1130,11 @@ cd supra-QE
           <ol style="margin:0.6rem 0 0.6rem 1.2rem;font-size:0.95em">
             <li>Télécharger via le bouton <em>Download</em> de l’interface 06 (fichier <code>telechargements/QE-Alamode_v1.3_2026-12-19.tar.gz</code>).</li>
             <li>Extraire : <code>tar xzf QE-Alamode_v1.3_2026-12-19.tar.gz && cd QE-Alamode_interface</code>.</li>
-            <li>Nouveautés 2026-12-19 : maille bcc <code>ibrav=3</code> corrigée ; RTA bloqué si fit &gt; 2&nbsp;%, modes imaginaires ou &lt; 35 motifs ; fiche et Résultats avec discussion et exploitation ; alerte disque / clé USB.</li>
-            <li><strong>Une fois</strong> : <code>./configure.sh --install-deps</code> puis <code>./configure.sh --non-interactif -y</code>
-            (écrit <code>config_local.sh</code>, vérifie <code>ldd bin/*</code>).</li>
+            <li>Nouveautés 2026-12-19 : maille bcc <code>ibrav=3</code> corrigée ; RTA bloqué si fit &gt; 2&nbsp;%, modes imaginaires ou &lt; 35 motifs ; fiche et Résultats avec discussion et exploitation ; alerte disque / clé USB ; <code>configure.sh</code> installe les prérequis et l’API de ce PC.</li>
+            <li><strong>Une fois</strong> : <code>./configure.sh -y</code>
+            — prérequis système, Python, API locale de ce PC, chemins <code>bin/</code> et <code>lib/</code>, <code>config_local.sh</code>.</li>
+            <li>Si le navigateur est sur un <strong>autre PC</strong> : <code>./configure.sh -y --lan</code>
+            (API <code>0.0.0.0</code> + jeton ; l’URL avec <code>?token=</code> est affichée par configure / DEMARRER).</li>
             <li>Parallélisme (recommandé) : éditer <code>config_local.sh</code> — ex. OpenMP seul
             <code>QE_NPROC=1</code>, <code>OMP_NUM_THREADS=24</code> ; ou MPI+OpenMP <code>8×3</code> si <code>pw.x</code> est compilé MPI.</li>
             <li>Chaque session : <code>./DEMARRER.sh</code> → <strong>http://127.0.0.1:5020/</strong> (arrêt : <code>./ARRETER.sh</code>).</li>
@@ -1140,8 +1142,8 @@ cd supra-QE
           </ol>
           <pre>tar xzf QE-Alamode_v1.3_2026-12-19.tar.gz
 cd QE-Alamode_interface
-./configure.sh --install-deps
-./configure.sh --non-interactif -y
+./configure.sh -y
+# autre PC navigateur : ./configure.sh -y --lan
 # éditer config_local.sh (QE_NPROC, OMP_NUM_THREADS, QE_TIMEOUT / QE_TIMEOUT_CAP)
 ./DEMARRER.sh
 # Parcours : Optimisation (VC-RELAX/SCF) → Calculs (supercellule, pw.x, alm, anphon) → Résultats
